@@ -1,4 +1,4 @@
 # TODAY Context
-> TODAY Context 是一个轻量级依赖注入框架
+> TODAY Context is a Java library for dependency injection and aspect oriented programing
 
 ![LOGO](https://taketoday.cn/favicon.ico "LOGO")
